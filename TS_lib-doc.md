@@ -3,7 +3,7 @@
 
 #### `TS_lib(const Stream* s1)`
 
-TS_lib constructor
+TS_lib constructor.
 
 | Parameter | Description |
 | :-------- | :------- | 
@@ -13,7 +13,7 @@ TS_lib constructor
 
 #### `TS_lib(const Stream* s1, const Rt_values* rt_values, const Page* pages, const uint16_t num_pages)`
 
-TS_lib constructor
+TS_lib constructor.
 
 | Parameter | Description |
 | :-------- | :------- | 
@@ -24,3 +24,127 @@ TS_lib constructor
 
 
 
+#### `void update(void)`
+
+Call this function frequently to update stream communication.
+
+| Parameter | Description |
+| :-------- | :------- | 
+| | |
+
+| Return | Description |
+| :-------- | :------- | 
+| | |
+
+
+
+#### `void setCodeVersion(const char* code_version)`
+
+Change code version.
+
+| Parameter | Description |
+| :-------- | :------- | 
+| `char* code_version` | New code version. |
+
+| Return | Description |
+| :-------- | :------- | 
+| | |
+
+
+
+#### `char* getCodeVersion(void)`
+
+Return code version.
+
+| Parameter | Description |
+| :-------- | :------- | 
+| | |
+
+| Return | Description |
+| :-------- | :------- | 
+| `char*` | Code version |
+
+
+
+#### `void setPages(const Page* pages, const uint16_t num_pages)`
+
+Change the array of pages.
+
+| Parameter | Description |
+| :-------- | :------- | 
+| `Page* pages` | Array of pages. |
+| `uint16_t num_pages` | Number of Page in pages. |
+
+| Return | Description |
+| :-------- | :------- | 
+| | |
+
+
+
+#### `Page* getPages(void)`
+
+Return the address of the first element of pages.
+
+| Parameter | Description |
+| :-------- | :------- | 
+| |  |
+
+| Return | Description |
+| :-------- | :------- | 
+| `Page*` | Address of the first element of pages. |
+
+
+
+#### `Page* getPage(const uint16_t pageNum)`
+
+Return the address of the 'pageNum' element of pages. If pageNum is invalid, return `nullptr`.
+
+| Parameter | Description |
+| :-------- | :------- | 
+| `uint16_t pageNum` | Index of pages. |
+
+| Return | Description |
+| :-------- | :------- | 
+| `Page*` | Address of the 'pageNum' element of pages, `nullptr` if pageNum is invalid. |
+
+
+
+#### `uint16_t getPageNum(void)`
+
+Return number of pages.
+
+| Parameter | Description |
+| :-------- | :------- | 
+| | |
+
+| Return | Description |
+| :-------- | :------- | 
+| `uint16_t` | number of pages |
+
+
+
+#### `void setRtData(const Rt_values* rt_values)`
+
+Change the struct that contains realtime data values.
+
+| Parameter | Description |
+| :-------- | :------- | 
+| `Rt_values* rt_values` | Realtime data struct. |
+
+| Return | Description |
+| :-------- | :------- | 
+| | |
+
+
+
+#### `Rt_values* getRtData(void)`
+
+Return a pointer to the realtime data struct.
+
+| Parameter | Description |
+| :-------- | :------- | 
+| | |
+
+| Return | Description |
+| :-------- | :------- | 
+| `Rt_values*` | Realtime data struct |
