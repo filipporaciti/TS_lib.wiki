@@ -119,7 +119,7 @@ Return number of pages.
 
 | Return | Description |
 | :-------- | :------- | 
-| `uint16_t` | number of pages |
+| `uint16_t` | Number of pages |
 
 <hr>
 
