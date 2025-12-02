@@ -9,7 +9,7 @@ TS_lib constructor.
 | :-------- | :------- | 
 | `Stream* s1` | Stream pointer where TS_lib read/write bytes to communicate with TunerStudio. |
 
-
+<hr>
 
 #### `TS_lib(const Stream* s1, const Rt_values* rt_values, const Page* pages, const uint16_t num_pages)`
 
@@ -22,7 +22,7 @@ TS_lib constructor.
 | `Page* pages` | Array of Page. |
 | `uint16_t num_pages` | Number of elements of pages. |
 
-
+<hr>
 
 #### `void update(void)`
 
@@ -36,7 +36,7 @@ Call this function frequently to update stream communication.
 | :-------- | :------- | 
 | | |
 
-
+<hr>
 
 #### `void setCodeVersion(const char* code_version)`
 
@@ -50,7 +50,7 @@ Change code version.
 | :-------- | :------- | 
 | | |
 
-
+<hr>
 
 #### `char* getCodeVersion(void)`
 
@@ -64,7 +64,7 @@ Return code version.
 | :-------- | :------- | 
 | `char*` | Code version |
 
-
+<hr>
 
 #### `void setPages(const Page* pages, const uint16_t num_pages)`
 
@@ -79,7 +79,7 @@ Change the array of pages.
 | :-------- | :------- | 
 | | |
 
-
+<hr>
 
 #### `Page* getPages(void)`
 
@@ -93,7 +93,7 @@ Return the address of the first element of pages.
 | :-------- | :------- | 
 | `Page*` | Address of the first element of pages. |
 
-
+<hr>
 
 #### `Page* getPage(const uint16_t pageNum)`
 
@@ -107,7 +107,7 @@ Return the address of the 'pageNum' element of pages. If pageNum is invalid, ret
 | :-------- | :------- | 
 | `Page*` | Address of the 'pageNum' element of pages, `nullptr` if pageNum is invalid. |
 
-
+<hr>
 
 #### `uint16_t getPageNum(void)`
 
@@ -121,7 +121,7 @@ Return number of pages.
 | :-------- | :------- | 
 | `uint16_t` | number of pages |
 
-
+<hr>
 
 #### `void setRtData(const Rt_values* rt_values)`
 
@@ -135,7 +135,7 @@ Change the struct that contains realtime data values.
 | :-------- | :------- | 
 | | |
 
-
+<hr>
 
 #### `Rt_values* getRtData(void)`
 
