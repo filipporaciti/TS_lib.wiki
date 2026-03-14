@@ -24,6 +24,21 @@ TS_lib constructor.
 
 <hr>
 
+#### `void init(void)`
+
+Initialize all internal parameters. <br>
+Advice: call it in setup function. 
+
+| Parameter | Description |
+| :-------- | :------- | 
+| | |
+
+| Return | Description |
+| :-------- | :------- | 
+| | |
+
+<hr>
+
 #### `void update(void)`
 
 Call this function frequently to update stream communication.
